@@ -1,3 +1,7 @@
+.gitkeep
+.env.*
+fly.toml
+
 # compiled output
 !/dist/.gitkeep
 /dist
